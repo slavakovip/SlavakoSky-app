@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,300;1,400&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Merriweather", serif;
+  --font-serif: "Playfair Display", serif;
+  --color-zen-bg: #F7F5F0;
+  --color-zen-paper: #FFFFFF;
+  --color-zen-ink: #2C2A29;
+  --color-zen-red: #9B2226;
+  --color-zen-red-hover: #7A1A1E;
+  --color-zen-muted: #8C8782;
+  --color-zen-border: #E8E4DB;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-zen-bg);
+  color: var(--color-zen-ink);
+}
